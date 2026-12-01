@@ -258,7 +258,7 @@ export const portfolioData = {
       category: 'Live Web',
       timeline: 'Selected Live Project',
       featured: false,
-      liveUrl: 'https://www.vishuddhayoga.com',
+      liveUrl: 'https://vishuddhayoga.com/',
       technologies: ['Web Development', 'Bilingual Content', 'Trial Registration'],
       summary:
         'Yoga and wellness website featuring bilingual content support and an online trial registration experience.',
