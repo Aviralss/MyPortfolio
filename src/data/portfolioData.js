@@ -239,7 +239,7 @@ export const portfolioData = {
       category: 'Hackathon',
       timeline: '2026',
       featured: true,
-      liveUrl: 'https://abandoned-but-not-forgottenn-iuvad19j4-aviral-f96f.vercel.app',
+      liveUrl: 'https://abandoned-but-not-forgottenn.vercel.app/',
       recognition: 'Presented at Chandigarh University Local Chapter (Results Awaited)',
       technologies: ['Web Development', 'Data Analysis', 'AI/ML'],
       summary:
@@ -288,7 +288,7 @@ export const portfolioData = {
       category: 'Live Web',
       timeline: 'Selected Live Project',
       featured: false,
-      liveUrl: 'https://web-dev-note-swebsite-79qbzteac-aviral-f96f.vercel.app',
+      liveUrl: 'https://web-dev-note-swebsite.vercel.app/',
       technologies: ['Web Development', 'Learning Resources', 'Quizzes & Tracking'],
       summary:
         'Educational website focused on structured learning resources, study notes, interactive quizzes, and progress tracking.',
